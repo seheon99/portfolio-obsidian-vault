@@ -1,6 +1,6 @@
 ---
-ko: 언제나가
-en: Time to go
+title: 언제나가
+englishTitle: Time to go
 room: 언제나가 전시실
 description: 유세헌 포트폴리오 전시의 작품, 언제나가(Time to go) 페이지
 sample: true

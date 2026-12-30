@@ -1,6 +1,6 @@
 ---
-ko: 분리수거 박사님
-en: Dr. Trash
+title: 분리수거 박사님
+englishTitle: Dr. Trash
 description: 유세헌 포트폴리오 전시의 작품, 분리수거 박사님(Dr. Trash) 페이지
 sample: true
 ---

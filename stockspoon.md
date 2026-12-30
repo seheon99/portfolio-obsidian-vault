@@ -1,14 +1,13 @@
 ---
-ko: 스톡스푼
-en: StockSpoon
+title: 스톡스푼
+englishTitle: StockSpoon
 room: 스톡스푼 전시실
 description: AI와의 모의투자 대결로 매매 판단을 연습하는 서비스
 summary: AI와의 모의투자 대결로 매매 판단을 연습하는 서비스
-keyFigure:
-  value: −97.2%
-  lines:
-    - 시세 DB의 CPU 사용 시간
-    - (로컬 시험, 153.8초 → 4.3초)
+keyFigureValue: −97.2%
+keyFigureLines:
+  - 시세 DB의 CPU 사용 시간
+  - (로컬 시험, 153.8초 → 4.3초)
 mainDrawing: site-sketch.svg
 sample: false
 ---

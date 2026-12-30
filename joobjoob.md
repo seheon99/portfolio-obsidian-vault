@@ -1,6 +1,6 @@
 ---
-ko: 줍줍
-en: JoobJoob
+title: 줍줍
+englishTitle: JoobJoob
 room: 줍줍 전시실
 description: 유세헌 포트폴리오 전시의 작품, 줍줍(JoobJoob) 페이지
 sample: true

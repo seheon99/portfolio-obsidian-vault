@@ -1,6 +1,6 @@
 ---
-ko: 핏
-en: F-IT
+title: 핏
+englishTitle: F-IT
 description: 유세헌 포트폴리오 전시의 작품, 핏(F-IT) 페이지
 sample: true
 ---

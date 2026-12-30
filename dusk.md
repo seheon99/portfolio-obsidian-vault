@@ -1,6 +1,6 @@
 ---
-ko: DUSK
-en: DUSK
+title: DUSK
+englishTitle: DUSK
 description: 유세헌 포트폴리오 전시의 작품, DUSK 페이지
 sample: true
 ---

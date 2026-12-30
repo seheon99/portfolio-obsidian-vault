@@ -1,6 +1,6 @@
 ---
-ko: 심장
-en: Simjang
+title: 심장
+englishTitle: Simjang
 room: 심장 전시실
 description: 유세헌 포트폴리오 전시의 작품, 심장(Simjang) 페이지
 sample: true

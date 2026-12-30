@@ -1,6 +1,6 @@
 ---
-ko: 기프트허브
-en: GiftHub
+title: 기프트허브
+englishTitle: GiftHub
 description: 유세헌 포트폴리오 전시의 작품, 기프트허브(GiftHub) 페이지
 sample: true
 ---

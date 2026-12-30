@@ -1,6 +1,6 @@
 ---
-ko: 기계실
-en: Machine Room
+title: 기계실
+englishTitle: Machine Room
 description: 유세헌 포트폴리오 전시에서 홈 서버와 보안 사고를 다루는 기계실 페이지
 sample: true
 ---

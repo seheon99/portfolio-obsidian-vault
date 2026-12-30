@@ -1,6 +1,6 @@
 ---
-ko: 핑퐁
-en: Ping Pong
+title: 핑퐁
+englishTitle: Ping Pong
 description: 유세헌 포트폴리오 전시의 작품, 핑퐁(Ping Pong) 페이지
 sample: true
 ---

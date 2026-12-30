@@ -1,6 +1,6 @@
 ---
-ko: Todok
-en: Todok
+title: Todok
+englishTitle: Todok
 room: Todok 전시실
 description: 유세헌 포트폴리오 전시의 작품, Todok 페이지
 sample: true
