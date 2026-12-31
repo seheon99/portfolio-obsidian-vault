@@ -2,6 +2,7 @@
 title: 기프트허브
 englishTitle: GiftHub
 description: 받은 이미지를 공유하면 기프티콘을 알아서 등록하고, 만료 전에 알려 주는 앱
+mainDrawing: gifthub-main.svg
 sample: false
 ---
 

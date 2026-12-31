@@ -2,6 +2,7 @@
 title: 분리수거 박사님
 englishTitle: Dr. Trash
 description: 쓰레기통의 카메라와 AI가 분리수거를 확인하고 점수를 주는 서비스
+mainDrawing: dr-trash-main.svg
 sample: false
 ---
 

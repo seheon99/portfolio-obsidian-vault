@@ -2,6 +2,7 @@
 title: DUSK
 englishTitle: DUSK
 description: 시트 한 행을 Meta 광고로 등록하고, 집행은 사람이 결정하는 자동화
+mainDrawing: dusk-main.svg
 sample: false
 ---
 

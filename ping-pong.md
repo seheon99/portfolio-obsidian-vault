@@ -2,6 +2,7 @@
 title: 핑퐁
 englishTitle: Ping Pong
 description: 채팅하고 친구를 사귀며 실시간으로 겨루는 웹 탁구 게임
+mainDrawing: ping-pong-main.svg
 sample: false
 ---
 

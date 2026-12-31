@@ -2,6 +2,7 @@
 title: 핏
 englishTitle: F-IT
 description: 사이드 프로젝트를 함께할 팀원을 자동으로 찾아 주는 웹 서비스
+mainDrawing: f-it-main.svg
 sample: false
 ---
 
