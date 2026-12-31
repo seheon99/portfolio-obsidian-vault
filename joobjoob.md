@@ -8,7 +8,8 @@ keyFigureValue: 39개
 keyFigureLines:
   - 뉴스레터 메일 한 통에서 나눠
   - 하나씩 고를 수 있게 한 소식
-sample: true
+mainDrawing: joobjoob-main.svg
+sample: false
 ---
 
 ## 문제
@@ -29,7 +30,7 @@ sample: true
 
 Site plan
 
-![[joobjoob-placeholder.svg]]
+![[joobjoob-site-plan.svg]]
 
 **고민:** RSS는 서버가 찾아가서 가져와야 하고, 뉴스레터는 메일로 찾아옵니다. 들어오는 길은 다르지만 사용자에게는 똑같은 소식입니다.
 
@@ -39,7 +40,7 @@ Site plan
 
 Architecture
 
-![[joobjoob-placeholder.svg]]
+![[joobjoob-architecture.svg]]
 
 **고민:** 메일함에는 뉴스레터만 오지 않습니다. 구독 확인 메일도 오고, 아직 지원하지 않는 뉴스레터도 옵니다. 같은 메일이 두 번 전달되기도 합니다.
 
@@ -51,7 +52,7 @@ Module detail
 
 ### 뉴스레터마다 하나씩 만든 파서
 
-![[joobjoob-placeholder.svg]]
+![[joobjoob-module-parser.svg]]
 
 **고민:** 뉴스레터마다 본문 모양도, 구독 방법도 다릅니다. LLM에게 맡기면 어떤 메일이든 나눌 수 있지만, 잘못 나눠도 사람이 보기 전에는 알 수 없습니다.
 
@@ -59,7 +60,7 @@ Module detail
 
 ### 기다리지 않는 카드
 
-![[joobjoob-placeholder.svg]]
+![[joobjoob-module-card.svg]]
 
 **고민:** 카드를 넘길 때마다 서버의 답을 기다리면 흐름이 끊깁니다. 먼저 넘기고 나중에 저장하면, 저장이 실패했을 때 화면과 서버가 달라집니다.
 
@@ -67,7 +68,7 @@ Module detail
 
 ### 되살아나지 않는 탈퇴
 
-![[joobjoob-placeholder.svg]]
+![[joobjoob-module-withdrawal.svg]]
 
 **고민:** 탈퇴한 사용자의 데이터를 지워도 백업에는 남아 있습니다. 장애로 백업을 복원하면 탈퇴한 사람이 다시 나타납니다.
 
@@ -79,7 +80,7 @@ Implementation detail
 
 ### 실제 메일을 읽지 못한 파서
 
-![[joobjoob-placeholder.svg]]
+![[joobjoob-implementation-parser.svg]]
 
 - **문제:** 첫 파서는 예상한 메일 모양과 직접 만든 예시로 시험했습니다. 실제로 도착한 GeekNews Weekly 387호는 뉴스레터로 알아보지도 못했고, 파서에 직접 넣어도 소식이 0개였습니다.
 - **판단:** 진짜 메일에는 뉴스레터를 구분하려고 확인하던 정보가 없었고, 본문도 제목 나열이 아니라 번호 목록이었습니다.
@@ -88,7 +89,7 @@ Implementation detail
 
 ### 하나가 실패하면 함께 되돌아가던 카드
 
-![[joobjoob-placeholder.svg]]
+![[joobjoob-implementation-rollback.svg]]
 
 - **문제:** 라이브러리의 되돌리기 기능은 피드 전체를 이전 모습으로 돌립니다. 여러 카드를 빠르게 넘기는 동안 하나가 실패하면 이미 고른 다른 소식까지 되돌아올 수 있었습니다. 고르고 바로 취소하면 두 요청의 순서가 뒤바뀔 수도 있었습니다.
 - **판단:** 되돌리기 기능을 감싸면 문제를 숨길 뿐이라고 보고, 처음에 정한 방식을 뒤집었습니다. 이유는 결정 기록으로 남겼습니다.
@@ -98,7 +99,7 @@ Implementation detail
 
 ### 고르는 순간 바뀌던 소식
 
-![[joobjoob-placeholder.svg]]
+![[joobjoob-implementation-lock.svg]]
 
 - **문제:** 파서를 고친 뒤 지난 메일을 다시 처리하는 동안 사용자가 그 소식을 고르면, 이미 고른 소식의 제목과 링크가 바뀔 수 있었습니다.
 - **판단:** 사용자가 결정한 소식은 운영자도 바꾸지 않는 것이 원칙입니다. 확인하는 일과 바꾸는 일 사이에 틈이 없어야 했습니다.
