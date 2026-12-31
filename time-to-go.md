@@ -3,7 +3,7 @@ title: 언제나가
 englishTitle: Time to Go
 room: 언제나가 전시실
 description: 도착할 시각을 정하면 언제 출발해야 하는지 알려 주는 서비스
-summary: 도착할 시각을 정하면 언제 출발해야 하는지 알려 주는 서비스
+summary: 도착할 시각을 정하면 나갈 시각을 알려 주는 서비스
 keyFigureValue: 1번
 keyFigureLines:
   - 출발 시각을 구하는 경로 조회
